@@ -48,3 +48,8 @@ test("numeric strings are accepted for number fields, other strings are not", as
   // still checked against min/max after conversion
   assert.equal((await sentBody("agent", { url: "https://example.com", prompt: "q", maxPages: "50" })).res.isError, true);
 });
+
+test("no tool description names a search engine", () => {
+  const text = JSON.stringify(tools.map((t) => [t.description, Object.values(t.schema).map((s) => s.description)]));
+  assert.doesNotMatch(text, /google|bing|duckduckgo|brave/i);
+});

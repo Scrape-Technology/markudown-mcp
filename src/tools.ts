@@ -186,7 +186,7 @@ export const tools: ToolDefinition[] = [
   {
     name: "search",
     description:
-      "Run a Google search and optionally scrape the content of the top results. Returns search result URLs and, when enabled, their full markdown content.",
+      "Run a web search and optionally scrape the content of the top results. Returns search result URLs and, when enabled, their full markdown content.",
     schema: {
       query: z.string().describe("The search query"),
       limit: z

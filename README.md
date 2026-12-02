@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/markudown-mcp.svg)](https://www.npmjs.com/package/markudown-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-MCP server for [MarkUDown / Scrape Technology](https://scrapetechnology.com) — gives AI agents (Claude, Cursor, Windsurf, n8n, LangGraph, etc.) access to web scraping, Google search, data extraction, and more.
+MCP server for [MarkUDown / Scrape Technology](https://scrapetechnology.com) — gives AI agents (Claude, Cursor, Windsurf, n8n, LangGraph, etc.) access to web scraping, web search, data extraction, and more.
 
 **No infrastructure needed.** Just an API key — get one free at [scrapetechnology.com/markudown/register](https://scrapetechnology.com/markudown/register) (**500 free credits, no credit card**). Docs: [scrapetechnology.com/markudown/docs](https://scrapetechnology.com/markudown/docs).
 
@@ -150,7 +150,7 @@ Recursively crawl a website, following internal links. Returns Markdown for each
 ---
 
 ### `search`
-Run a Google search and optionally scrape the full content of each result page.
+Run a web search and optionally scrape the full content of each result page.
 
 | Parameter | Type | Default | Description |
 |---|---|---|---|
