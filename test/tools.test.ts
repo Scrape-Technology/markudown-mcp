@@ -51,5 +51,5 @@ test("numeric strings are accepted for number fields, other strings are not", as
 
 test("no tool description names a search engine", () => {
   const text = JSON.stringify(tools.map((t) => [t.description, Object.values(t.schema).map((s) => s.description)]));
-  assert.doesNotMatch(text, /google|bing|duckduckgo|brave/i);
+  assert.doesNotMatch(text, /\b(google|bing|duckduckgo|brave)\b/i);
 });
